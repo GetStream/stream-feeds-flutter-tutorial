@@ -61,6 +61,7 @@ class _CommentComposerState extends State<CommentComposer> {
         activityId: widget.activity.activityId,
       ),
     );
+    if (!mounted) return;
     _controller.clear();
   }
 }

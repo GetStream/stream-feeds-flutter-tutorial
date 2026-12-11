@@ -85,6 +85,7 @@ class _ActivityComposerState extends State<ActivityComposer> {
         attachmentUploads: _attachment != null ? [_attachment!] : null,
       ),
     );
+    if (!mounted) return;
     _controller.clear();
     setState(() {
       _attachment = null;

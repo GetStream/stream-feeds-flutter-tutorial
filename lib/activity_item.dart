@@ -21,6 +21,8 @@ class ActivityItem extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final initial = activity.user.name?.characters.firstOrNull ?? '';
+
     return Card(
       margin: EdgeInsets.all(8),
       child: Padding(
@@ -31,7 +33,7 @@ class ActivityItem extends StatelessWidget {
             Padding(
               padding: EdgeInsets.only(top: 4),
               child: CircleAvatar(
-                child: Text(activity.user.name?[0].toUpperCase() ?? ''),
+                child: Text(initial.toUpperCase()),
               ),
             ),
             SizedBox(width: 8),
